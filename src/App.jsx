@@ -11,8 +11,8 @@ function App() {
 
   return (
     <>
-      <Login />
       <Header />
+      <Login />
       <Counter />
     </>
   )

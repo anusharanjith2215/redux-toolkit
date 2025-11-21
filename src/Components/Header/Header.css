@@ -1,4 +1,9 @@
-.header-container {
+.header-container{
     display: flex;
-    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    background-color: rgb(129, 205, 22);
+    width: 100%;
+    height: 40px;
 }
